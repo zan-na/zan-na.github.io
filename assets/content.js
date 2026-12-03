@@ -35,8 +35,8 @@ window.SITE = {
     {
       title: "Counting <i>D</i><sub>4</sub>-field extensions by multi-invariants",
       coauthors: "Willem Hansen",
-      venue: "Preprint",
-      year: 2025,
+      venue: "Trans. Amer. Math. Soc., to appear",
+      year: "",                      // once it is published: remove ", to appear" above and put the year here
       arxiv: "2507.12342"
     }
   ],
